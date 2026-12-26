@@ -1,0 +1,6 @@
+/* Notes feature styles are split by sheet so each stays easy to scan and edit. */
+@import './styles/shell.css';
+@import './styles/time.css';
+@import './styles/periods.css';
+@import './styles/sources.css';
+@import './styles/responsive.css';

@@ -1,0 +1,88 @@
+/* Day / Night pill — lives on the dark rail in both themes. */
+.theme-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 2px;
+  padding: 3px;
+  border: 1px solid rgba(243, 234, 216, 0.18);
+  border-radius: var(--radius-pill);
+  background: rgba(243, 234, 216, 0.055);
+  box-shadow: 0 1px 0 rgba(243, 234, 216, 0.06) inset;
+  color: rgba(243, 234, 216, 0.58);
+  transition:
+    border-color 0.2s ease,
+    background-color 0.2s ease;
+}
+
+.theme-pill:hover {
+  border-color: rgba(243, 234, 216, 0.36);
+  background: rgba(243, 234, 216, 0.08);
+}
+
+.theme-pill-side {
+  display: inline-flex;
+  flex: 1 1 0;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-width: 0;
+  padding: 6px 9px;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-sans);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+  line-height: 1;
+  color: inherit;
+  white-space: nowrap;
+  transition:
+    background-color 0.22s ease,
+    color 0.22s ease,
+    box-shadow 0.22s ease;
+}
+
+.theme-pill-side svg {
+  flex: 0 0 auto;
+}
+
+.theme-pill-side.is-active {
+  color: #1b2a26;
+  background: var(--cream-on-dark);
+  box-shadow: 0 4px 10px -6px rgba(0, 0, 0, 0.8);
+}
+
+:root[data-theme='night'] .theme-pill-side.is-active {
+  color: #231b0d;
+  background: var(--mustard);
+}
+
+/* Sidebar placement: full-width pill above the memory meter. */
+.sidebar > .theme-pill {
+  display: flex;
+  width: 100%;
+  margin-top: 14px;
+}
+
+.sidebar > .theme-pill .theme-pill-side {
+  padding: 7px 8px;
+}
+
+/* Mobile header placement: compact icon track beside the score. */
+.theme-pill--compact {
+  flex: 0 0 auto;
+}
+
+.theme-pill--compact .theme-pill-side {
+  flex: 0 0 auto;
+  padding: 6px 7px;
+}
+
+.theme-pill--compact .theme-pill-word {
+  display: none;
+}
+
+@media (min-width: 961px) and (max-height: 860px) {
+  .sidebar > .theme-pill {
+    margin-top: 12px;
+  }
+}

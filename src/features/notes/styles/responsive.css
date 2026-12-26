@@ -1,0 +1,519 @@
+/* ═══════════════════════════════ NOTES · RESPONSIVE ═══════════════════════════════ */
+@media (max-width: 1120px) {
+  .sheet-hero {
+    grid-template-columns: 1fr;
+    gap: 24px;
+    padding-top: 21px;
+    padding-bottom: 23px;
+  }
+
+  .sheet-art {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    transform: rotate(0.5deg);
+  }
+
+  .tree-columns {
+    grid-template-columns: 1fr;
+  }
+
+  .tree-fork {
+    display: none;
+  }
+
+  .tree-root {
+    margin-bottom: 12px;
+  }
+
+  .arch-verdict {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    gap: 3px 12px;
+    align-items: center;
+  }
+
+  .arch-stamp {
+    grid-row: span 2;
+    align-self: start;
+    margin-top: 2px;
+  }
+
+  .arch-vs {
+    margin-top: 0;
+  }
+}
+
+@media (max-width: 1040px) {
+  .note-block {
+    padding: 24px 23px 25px;
+  }
+
+  .conversion-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .conversion-pair {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ladder-grid--4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 820px) {
+  .thinker-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .thinker-card,
+  .thinker-card:nth-child(4) {
+    grid-column: span 1;
+  }
+
+  .thinker-card:nth-child(5) {
+    grid-column: 1 / -1;
+  }
+
+  .study-periods {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .example-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .example-card dl {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    column-gap: 16px;
+  }
+
+  .era-context {
+    grid-template-columns: 1fr;
+  }
+
+  .era-context-item {
+    display: flex;
+    align-items: baseline;
+    gap: 10px;
+  }
+
+  .era-context-item span {
+    flex: 0 0 auto;
+  }
+
+  .era-context-item p {
+    margin-top: 0;
+  }
+
+  .calendar-ladder {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    max-width: 460px;
+  }
+
+  .calendar-arrow {
+    height: 22px;
+    transform: rotate(90deg);
+  }
+
+  .calendar-card {
+    padding: 14px 15px 13px;
+  }
+
+  .cellarius-card {
+    grid-template-columns: auto minmax(0, 1fr);
+  }
+
+  .cellarius-tags {
+    grid-column: 1 / -1;
+    flex-direction: row;
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 960px) {
+  .sheet-tabs {
+    scroll-margin-top: 122px;
+  }
+}
+
+@media (max-width: 700px) {
+  .notes-masthead {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding-top: 2px;
+  }
+
+  .masthead-note {
+    max-width: 46ch;
+    padding-bottom: 0;
+  }
+
+  .sheet-tabs {
+    grid-template-columns: 1fr;
+    gap: 7px;
+    margin-top: 18px;
+    padding-bottom: 16px;
+  }
+
+  .sheet-tab {
+    grid-template-columns: 30px minmax(0, 1fr) auto;
+    grid-template-rows: auto;
+    align-items: center;
+    padding: 10px 12px 10px 11px;
+  }
+
+  .sheet-tab-meta {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: center;
+  }
+
+  .sheet-tab.is-active {
+    transform: rotate(-0.4deg);
+  }
+
+  .note-block {
+    padding: 21px 17px 21px;
+    border-radius: 19px 15px 18px 14px;
+  }
+
+  .note-block::before {
+    left: 21px;
+  }
+
+  .block-head {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 9px;
+  }
+
+  .block-intro {
+    flex: none;
+    max-width: none;
+    padding-left: 47px;
+  }
+
+  .sticky-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .dating-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .anchor-items {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .unit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .unit-card:last-child {
+    grid-column: 1 / -1;
+  }
+
+  .rule-formulas {
+    grid-template-columns: 1fr;
+  }
+
+  .era-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .era-card:last-child:nth-child(odd) {
+    grid-column: auto;
+  }
+
+  .era-card {
+    border-bottom: 1px dashed var(--line);
+  }
+
+  .era-card:last-child {
+    border-bottom: 0;
+  }
+
+  .division-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .medieval-track {
+    grid-template-columns: 1fr;
+    gap: 6px;
+  }
+
+  .medieval-step {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .medieval-card {
+    width: 100%;
+  }
+
+  .track-arrow {
+    align-self: center;
+    transform: rotate(90deg);
+  }
+
+  .ladder-grid--3 {
+    grid-template-columns: 1fr;
+  }
+
+  .source-duel {
+    grid-template-columns: 1fr;
+    gap: 5px;
+  }
+
+  .source-vs {
+    padding: 2px 0;
+  }
+
+  .verdict-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .last-look {
+    grid-template-columns: 1fr;
+    gap: 18px;
+    padding: 23px 19px 21px;
+  }
+
+  .last-look-action {
+    align-items: stretch;
+  }
+}
+
+@media (max-width: 560px) {
+  .notes-title {
+    font-size: 37px;
+  }
+
+  .sheet-title {
+    font-size: 36px;
+  }
+
+  .sheet-dek {
+    font-size: 14.3px;
+  }
+
+  .sheet-hero {
+    padding-top: 16px;
+    padding-bottom: 18px;
+  }
+
+  .sheet-art {
+    padding: 15px 12px 11px;
+  }
+
+  .sheet-body {
+    gap: 17px;
+  }
+
+  .note-block {
+    padding: 19px 14px 18px;
+  }
+
+  .note-block::before {
+    left: 17px;
+    width: 38px;
+  }
+
+  .block-title-wrap {
+    gap: 10px;
+  }
+
+  .block-title {
+    font-size: 25px;
+  }
+
+  .block-intro {
+    padding-left: 0;
+    font-size: 12.5px;
+  }
+
+  .thinker-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .thinker-card:nth-child(5) {
+    grid-column: auto;
+  }
+
+  .sticky-note {
+    padding: 14px 14px 13px 15px;
+  }
+
+  .sticky-code {
+    font-size: 23px;
+  }
+
+  .tool-ages {
+    padding: 15px 14px;
+  }
+
+  .tool-track {
+    flex-basis: 100%;
+  }
+
+  .cellarius-card {
+    grid-template-columns: 1fr;
+    justify-items: start;
+    padding: 15px 14px;
+  }
+
+  .cellarius-stamp {
+    width: 82px;
+    height: 82px;
+  }
+
+  .cellarius-stamp span {
+    font-size: 35px;
+  }
+
+  .cellarius-tags {
+    grid-column: auto;
+  }
+
+  .study-period h4 {
+    font-size: 18px;
+  }
+
+  .strata-row {
+    grid-template-columns: 31px minmax(0, 1fr);
+    gap: 5px 9px;
+    padding: 10px 11px 10px 9px;
+  }
+
+  .strata-step {
+    width: 29px;
+    height: 29px;
+    grid-row: span 2;
+  }
+
+  .strata-date {
+    grid-column: 2;
+    justify-self: start;
+  }
+
+  .ladder-grid--4 {
+    grid-template-columns: 1fr;
+  }
+
+  .source-tree {
+    padding: 12px 10px 13px;
+  }
+
+  .tree-root {
+    padding: 11px 12px;
+  }
+
+  .tree-root-copy h4 {
+    font-size: 19px;
+  }
+
+  .tree-root-doodle {
+    display: none;
+  }
+
+  .tree-panel {
+    padding: 12px 10px 13px;
+  }
+
+  .tree-panel-doodle {
+    display: none;
+  }
+
+  .tree-children {
+    margin-left: 5px;
+    padding-left: 9px;
+  }
+
+  .arch-verdict {
+    display: block;
+  }
+
+  .arch-vs {
+    margin-top: 8px;
+  }
+
+  .conversion-pair {
+    grid-template-columns: 1fr;
+  }
+
+  .verdict-head {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .verdict-stamp {
+    align-self: flex-start;
+  }
+
+  .last-look {
+    padding: 21px 15px 18px;
+  }
+
+  .last-look-copy li {
+    font-size: 12.4px;
+  }
+}
+
+@media (max-width: 390px) {
+  .notes-title,
+  .sheet-title {
+    font-size: 32px;
+  }
+
+  .sheet-facts {
+    gap: 8px 13px;
+  }
+
+  .sheet-fact {
+    padding-right: 13px;
+  }
+
+  .sheet-fact strong {
+    font-size: 23px;
+  }
+
+  .sheet-fact span {
+    font-size: 8px;
+  }
+
+  .unit-grid {
+    gap: 7px;
+  }
+
+  .unit-value {
+    font-size: 25px;
+  }
+
+  .era-group {
+    margin-right: -2px;
+    margin-left: -2px;
+  }
+
+  .era-grid {
+    padding: 4px 8px 7px;
+  }
+
+  .calendar-ladder {
+    max-width: none;
+  }
+
+  .example-card dl {
+    grid-template-columns: 1fr;
+  }
+
+  .rule-bar em {
+    flex-basis: 100%;
+    text-align: center;
+  }
+}

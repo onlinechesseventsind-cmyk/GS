@@ -1,0 +1,124 @@
+:root {
+  color-scheme: light;
+
+  /* Paper & ink */
+  --paper: #efe4d0;
+  --paper-deep: #e7dac2;
+  --paper-light: #fbf6ec;
+  --paper-white: #fffaf1;
+  --ink: #1b2a26;
+  --ink-soft: #414d46;
+  --ink-muted: #737165;
+  --ink-faint: #9a9485;
+
+  /* Markers */
+  --clay: #c64a2c;
+  --clay-deep: #9c351c;
+  --clay-soft: #f3d2c4;
+  --mustard: #e2a63b;
+  --mustard-deep: #8a5e1c;
+  --mustard-soft: #f4e1ae;
+  --teal: #1f6f68;
+  --teal-deep: #155851;
+  --teal-soft: #cfe5df;
+  --olive: #66753f;
+  --olive-deep: #4b592d;
+  --olive-soft: #dfe5c9;
+  --sky-soft: #cfe3e8;
+  --good: #28715e;
+  --good-soft: #d9ebe3;
+  --bad: #b43f27;
+  --bad-soft: #f6d9cf;
+
+  /* Lines & shadows */
+  --line: rgba(27, 42, 38, 0.14);
+  --line-strong: rgba(27, 42, 38, 0.27);
+  --line-soft: rgba(27, 42, 38, 0.08);
+  --shadow-paper: 0 1px 0 rgba(255, 255, 255, 0.55) inset, 0 16px 34px -22px rgba(21, 32, 27, 0.5);
+  --shadow-card: 0 2px 0 rgba(27, 42, 38, 0.05), 0 18px 36px -25px rgba(27, 42, 38, 0.55);
+  --shadow-pop: 0 18px 45px -22px rgba(27, 42, 38, 0.45);
+  --shadow-lift: 0 22px 48px -24px rgba(21, 32, 27, 0.5);
+
+  /* Structure */
+  --sidebar-w: 264px;
+  --content-max: 1104px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 22px;
+  --radius-pill: 999px;
+  --sidebar-ink: #17231f;
+  --sidebar-ink-soft: #22342d;
+  --cream-on-dark: #f3ead8;
+
+  /* Type */
+  --font-display: 'Fraunces Variable', 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Manrope Variable', 'Manrope', 'Segoe UI', system-ui, sans-serif;
+  --font-hand: 'Caveat', 'Segoe Script', 'Bradley Hand', cursive;
+  --font-mono: 'JetBrains Mono Variable', 'JetBrains Mono', Consolas, monospace;
+
+  /* Sketch materials — details inside the hand-drawn still lifes */
+  --sk-parchment-back: #dfbf86;
+  --sk-parchment-mid: #ecd2a2;
+  --sk-parchment: #f5e2ba;
+  --sk-script: #5c4527;
+  --sk-leaf-rim: #9e7c45;
+  --sk-lens: #cfe5e6;
+}
+
+/* Night study: a lamp-lit desk rather than an inverted page.
+   Surfaces sink into deep green-black; accents brighten for text, while component
+   overrides in night.css quiet the hard-coded pastels and paper highlights. */
+:root[data-theme='night'] {
+  color-scheme: dark;
+
+  /* Paper & ink */
+  --paper: #0e1613;
+  --paper-deep: #090f0d;
+  --paper-light: #17231f;
+  --paper-white: #1e2c27;
+  --ink: #f2e9d8;
+  --ink-soft: #c9c2b2;
+  --ink-muted: #9a9587;
+  --ink-faint: #8f8a7c;
+
+  /* Markers — brighter inks for a dark ground */
+  --clay: #e2795b;
+  --clay-deep: #f19c82;
+  --clay-soft: #3b241e;
+  --mustard: #eab555;
+  --mustard-deep: #f0c474;
+  --mustard-soft: #3a2f1b;
+  --teal: #4bb3a7;
+  --teal-deep: #7bd1c6;
+  --teal-soft: #16332e;
+  --olive: #9aad67;
+  --olive-deep: #bccf8c;
+  --olive-soft: #242f1c;
+  --sky-soft: #1c3038;
+  --good: #55b899;
+  --good-soft: #14352c;
+  --bad: #e97c64;
+  --bad-soft: #3c211b;
+
+  /* Lines & shadows */
+  --line: rgba(241, 232, 214, 0.14);
+  --line-strong: rgba(241, 232, 214, 0.28);
+  --line-soft: rgba(241, 232, 214, 0.075);
+  --shadow-paper: 0 1px 0 rgba(255, 246, 230, 0.06) inset, 0 18px 38px -24px rgba(0, 0, 0, 0.85);
+  --shadow-card: 0 2px 0 rgba(0, 0, 0, 0.18), 0 18px 36px -25px rgba(0, 0, 0, 0.85);
+  --shadow-pop: 0 18px 45px -22px rgba(0, 0, 0, 0.75);
+  --shadow-lift: 0 22px 48px -24px rgba(0, 0, 0, 0.8);
+
+  /* Dark rail goes darker so night cards can still lift off it */
+  --sidebar-ink: #090f0d;
+  --sidebar-ink-soft: #16221e;
+  --cream-on-dark: #f3ead8;
+
+  /* Sketch materials — dark lamp-lit parchment and glass */
+  --sk-parchment-back: #2b2518;
+  --sk-parchment-mid: #342c1b;
+  --sk-parchment: #3e3420;
+  --sk-script: #efd08e;
+  --sk-leaf-rim: #b58f52;
+  --sk-lens: #23434b;
+}
